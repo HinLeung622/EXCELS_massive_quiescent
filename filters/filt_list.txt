@@ -1,0 +1,11 @@
+../filters/f435w
+../filters/f606w
+../filters/f814w
+../filters/F090W
+../filters/F115W
+../filters/F150W
+../filters/F200W
+../filters/F277W
+../filters/F356W
+../filters/F410M
+../filters/F444W
